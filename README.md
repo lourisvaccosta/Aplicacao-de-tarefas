@@ -31,4 +31,4 @@ O projeto foi organizado de forma modular para separar responsabilidades:
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+   git clone (https://github.com/lourisvaccosta/Aplicacao-de-tarefas.git)
